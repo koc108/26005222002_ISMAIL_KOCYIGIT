@@ -1,7 +1,7 @@
 CREATE TABLE IF NOT EXISTS notlar (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     baslik TEXT NOT NULL,
-    ders_adi TEXT NOT NULL,
+    ders_adi TEXT NOT NULL.
     oncelik INTEGER,
     olusturma TEXT DEFAULT CURRENT_TIMESTAMP
 );
